@@ -74,7 +74,7 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: ghcr.io/vaskozl/grafana:13.0.13@sha256:733efbe39d78bbd48b5bc075011bc0f8a7849cced7149e2f2b0cb3dd536d87e3
+    image: ghcr.io/vaskozl/grafana:13.0.14@sha256:f85167d0cf63876da3920abba67b4e76c4cc0ed4aecf5a0aef6f32a62fbebf23
     container_name: grafana
     restart: unless-stopped
     network_mode: service:ts-grafana
