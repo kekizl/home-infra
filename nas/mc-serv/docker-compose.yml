@@ -142,6 +142,7 @@ services:
       UID: "568"
       GID: "568"
       TZ: "Europe/Stockholm"
+      ALLOW_FLIGHT: "TRUE"
     volumes:
       - ${MC_ROOT}/homestead-data:/data
     restart: unless-stopped
@@ -169,7 +170,6 @@ services:
       BACKUP_INTERVAL: "6h"
       INITIAL_DELAY: "2m"
       BACKUP_ON_STARTUP: "true"
-      ALLOW_FLIGHT: "TRUE"
     volumes:
       - ${MC_ROOT}/homestead-data:/data:ro
       - ${MC_ROOT}/homestead-backups:/backups
