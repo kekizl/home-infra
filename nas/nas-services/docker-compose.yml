@@ -243,7 +243,7 @@ services:
     restart: unless-stopped
 
   otterwiki:
-    image: redimp/otterwiki:2-slim@sha256:e7d7fea961ca314fb348b855df3afa63ba22ad12799392acc85348aedac6229c
+    image: redimp/otterwiki:2-slim@sha256:1b6fe471d75f2069ba7759705b3ef4c5c4d28262f6d06b3750e2d5501dcc79af
     container_name: otterwiki
     restart: unless-stopped
     network_mode: service:ts-otterwiki
