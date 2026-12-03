@@ -51,4 +51,4 @@ volumes:
 
 secrets:
   ts_authkey:
-    file: ../../secrets/ts-authkey.enc.txt
+    file: ../../secrets/ts-authkey-container.enc.txt
