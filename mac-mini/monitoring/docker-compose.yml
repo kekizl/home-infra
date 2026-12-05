@@ -74,7 +74,7 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: ghcr.io/vaskozl/grafana:13.0.14@sha256:dba92e1a3af9b7d4b8e48fd4ba04863219c70f51a98518c76af642db9bafb409
+    image: ghcr.io/vaskozl/grafana:13.0.14@sha256:af5cc4cafef954cf76b719f6f4294bb11b728256e6d84c9eb1b39977b99bfe1a
     container_name: grafana
     restart: unless-stopped
     network_mode: service:ts-grafana
@@ -164,7 +164,7 @@ services:
     restart: unless-stopped
 
   node-exporter:
-    image: ghcr.io/vaskozl/prometheus-node-exporter:1.12.1@sha256:5c3661401ab10ce2a9650926a7c4eb927ec18ebdae952d05fb4f190798e87aca
+    image: ghcr.io/vaskozl/prometheus-node-exporter:1.12.1@sha256:8b3f96fb87e00370cbd42ca383c625ba7d284e14d14452fda1974348791c5a5b
     container_name: node-exporter
     restart: unless-stopped
     network_mode: service:ts-node-exporter
