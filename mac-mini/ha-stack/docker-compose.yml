@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   whisper:
-    image: rhasspy/wyoming-whisper:3.9.1@sha256:ac3fdbdb4d6d7c5899634a63cfe4bac78634d27c7a1b061b2bb5d8f1054853b5
+    image: rhasspy/wyoming-whisper:3.11.1@sha256:c47201a3780a7561284006f2380340ece0f9386cfd88f6d758f2018ed24fdd6d
     container_name: whisper
     security_opt:
       - no-new-privileges:true
@@ -19,7 +19,7 @@ services:
     restart: unless-stopped
 
   piper:
-    image: rhasspy/wyoming-piper:2.5.4@sha256:333622ab9e4bcd00c80a37219b90a1a9d6aa3fd1ad34e0a6e3bddd36ee999efd
+    image: rhasspy/wyoming-piper:2.5.5@sha256:9b15f47149d15cca372ab198bd7968b48489fde40e5908c906236f748f969839
     container_name: piper
     security_opt:
       - no-new-privileges:true

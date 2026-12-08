@@ -1,6 +1,6 @@
 services:
   ts-qbittorrent:
-    image: tailscale/tailscale:v1.106.3@sha256:c5566a976f36ba480daa74c8cb059eba6004e902c9998c08ab876a643ce050b4
+    image: tailscale/tailscale:v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c
     container_name: ts-qbittorrent
     hostname: qbittorrent
     security_opt:
@@ -50,7 +50,7 @@ services:
     restart: unless-stopped
 
   ts-prowlarr:
-    image: tailscale/tailscale:v1.106.3@sha256:c5566a976f36ba480daa74c8cb059eba6004e902c9998c08ab876a643ce050b4
+    image: tailscale/tailscale:v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c
     container_name: ts-prowlarr
     hostname: prowlarr
     security_opt:
@@ -94,7 +94,7 @@ services:
     restart: unless-stopped
 
   ts-lidarr:
-    image: tailscale/tailscale:v1.106.3@sha256:c5566a976f36ba480daa74c8cb059eba6004e902c9998c08ab876a643ce050b4
+    image: tailscale/tailscale:v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c
     container_name: ts-lidarr
     hostname: lidarr
     security_opt:
@@ -119,7 +119,7 @@ services:
       - arr-internal
 
   lidarr:
-    image: ghcr.io/vaskozl/lidarr:3.2.0.5144-r0@sha256:c693529b8e5b82adaf7cbbb620841a9bbbe52aed7a6de599bd5fecb00b1e889a
+    image: ghcr.io/vaskozl/lidarr:3.2.1.5196-r0@sha256:87aa2326c0d019fcf3a752eaadf70a08eeadd2362541427ca7abb237c609269c
     container_name: lidarr
     network_mode: service:ts-lidarr
     depends_on:
