@@ -75,7 +75,7 @@ services:
       - arr-internal
 
   prowlarr:
-    image: ghcr.io/vaskozl/prowlarr:2.6.6.5717-r0@sha256:c00ceb369518c8c2d6231bef493ee885ae26c3f2459b4508106ed8295dc1ae92
+    image: ghcr.io/vaskozl/prowlarr:3.1.0.5799-r0@sha256:f350bc710e62ac540a8688f80cd3061e56488700c0dfb6a9d6d76199e66691f9
     container_name: prowlarr
     network_mode: service:ts-prowlarr
     security_opt:
@@ -155,7 +155,7 @@ services:
       - arr-internal
 
   qbit-manage:
-    image: ghcr.io/stuffanthings/qbit_manage:v4.15.0@sha256:f8db47d6533bac7c7f71d367545c5059d7228bcca188db1e059dbf4a693d8362
+    image: ghcr.io/stuffanthings/qbit_manage:v5.0.0@sha256:42eb8c7071f753192c7fbc55e398228fc803a25ca70f810d3fae0db3e8896c51
     container_name: qbit-manage
     security_opt:
       - no-new-privileges:true
