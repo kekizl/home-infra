@@ -74,7 +74,7 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: ghcr.io/vaskozl/grafana:13.0.14@sha256:dba92e1a3af9b7d4b8e48fd4ba04863219c70f51a98518c76af642db9bafb409
+    image: ghcr.io/vaskozl/grafana:13.0.14@sha256:3fca4e4da80e53a2af65d5ec2978659fa640e0d80a2f6e5fbf1f1aaf37241fad
     container_name: grafana
     restart: unless-stopped
     network_mode: service:ts-grafana
@@ -269,7 +269,7 @@ services:
 
   # ---- uptime-kuma socket proxy ----
   socket-proxy-kuma:
-    image: tecnativa/docker-socket-proxy:3.4@sha256:027f9fa5ee70be5836eeaa10ce889d7a83f34a8db16a7f412818b92997e0beab
+    image: tecnativa/docker-socket-proxy:3.4@sha256:176254e4ac5b6d95baa498748b832b7473708154724c5208fbb788efa38a5c28
     container_name: socket-proxy-kuma
     restart: unless-stopped
     security_opt:
