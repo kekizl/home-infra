@@ -75,7 +75,7 @@ services:
       - arr-internal
 
   prowlarr:
-    image: ghcr.io/vaskozl/prowlarr:2.6.6.5717-r0@sha256:fe341ba194338b6d0b225d1f8103975092498d179e34a02e3435d38e19f75b42
+    image: ghcr.io/vaskozl/prowlarr:3.2.0.5840-r0@sha256:16d0e9d97001b68f0c05e800fdbc249886c06165a310262c18498206a9765e9f
     container_name: prowlarr
     network_mode: service:ts-prowlarr
     security_opt:
@@ -119,7 +119,7 @@ services:
       - arr-internal
 
   lidarr:
-    image: ghcr.io/vaskozl/lidarr:3.2.1.5196-r0@sha256:87aa2326c0d019fcf3a752eaadf70a08eeadd2362541427ca7abb237c609269c
+    image: ghcr.io/vaskozl/lidarr:4.0.0.5292-r0@sha256:c6617cbdf643ca1a3afa13fb0a6c45eb16d91a704e73367b87847e098bfad42b
     container_name: lidarr
     network_mode: service:ts-lidarr
     depends_on:
