@@ -1,6 +1,6 @@
 services:
   ts-mc:
-    image: tailscale/tailscale:v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c
+    image: tailscale/tailscale:v1.106.5@sha256:9119cc18a8d35d208f30dab95072c4311516c05f2419bc58b6f380008d10b387
     container_name: ts-mc
     hostname: mc
     security_opt:
@@ -28,7 +28,7 @@ services:
       - mc-net
 
   backup:
-    image: itzg/mc-backup:2026.12.1@sha256:8296a723d855b6c96194820fe383086cedc63ba6f2ee8c214f3899911115948f
+    image: itzg/mc-backup:2026.12.2@sha256:1607bc2a18a21d701c3ac607a8585bf1158a008cfb3363e881c1a5e4120c8301
     container_name: mc-backup
     network_mode: service:ts-mc
     restart: unless-stopped
@@ -83,7 +83,7 @@ services:
     restart: unless-stopped
 
   ts-homestead:
-    image: tailscale/tailscale:v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c
+    image: tailscale/tailscale:v1.106.5@sha256:9119cc18a8d35d208f30dab95072c4311516c05f2419bc58b6f380008d10b387
     container_name: ts-homestead
     hostname: homestead
     security_opt:
@@ -148,7 +148,7 @@ services:
     restart: unless-stopped
 
   homestead-backup:
-    image: itzg/mc-backup:2026.12.1@sha256:8296a723d855b6c96194820fe383086cedc63ba6f2ee8c214f3899911115948f
+    image: itzg/mc-backup:2026.12.2@sha256:1607bc2a18a21d701c3ac607a8585bf1158a008cfb3363e881c1a5e4120c8301
     container_name: homestead-backup
     network_mode: service:ts-homestead
     restart: unless-stopped
