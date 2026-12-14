@@ -3,7 +3,7 @@ version: "3.8"
 services:
   # ---- node-exporter ----
   ts-nas-node-exporter:
-    image: tailscale/tailscale:v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c
+    image: tailscale/tailscale:v1.106.5@sha256:9119cc18a8d35d208f30dab95072c4311516c05f2419bc58b6f380008d10b387
     container_name: ts-nas-node-exporter
     hostname: nas-node-exporter
     secrets:
@@ -26,7 +26,7 @@ services:
     restart: unless-stopped
 
   node-exporter:
-    image: ghcr.io/vaskozl/prometheus-node-exporter:1.13.1@sha256:b525350e72dd13a32704daa510240dea5e4e2ef35dc6efbf81b6d6767dec54d4
+    image: ghcr.io/vaskozl/prometheus-node-exporter:1.13.1@sha256:c11a5d8c45897362e21142034276229a8d03987b827ffa88f2025a313a4edb9c
     container_name: node-exporter
     restart: unless-stopped
     network_mode: service:ts-nas-node-exporter
