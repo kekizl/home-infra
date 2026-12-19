@@ -26,7 +26,7 @@ services:
       - arr-internal
 
   qbittorrent:
-    image: ghcr.io/vaskozl/qbittorrent-nox:5.3.1@sha256:b59a024ae3f0538b9be81d626a791134187b24f566ddfe010ce4ec5f7018e97a
+    image: ghcr.io/vaskozl/qbittorrent-nox:5.3.1@sha256:35bf195e1cd071b8ae5ccff765536c959bcb3a0e68bef35ac71567b35fcb3e8b
     container_name: qbittorrent
     network_mode: service:ts-qbittorrent
     depends_on:
@@ -75,7 +75,7 @@ services:
       - arr-internal
 
   prowlarr:
-    image: ghcr.io/vaskozl/prowlarr:3.2.0.5840-r0@sha256:16d0e9d97001b68f0c05e800fdbc249886c06165a310262c18498206a9765e9f
+    image: ghcr.io/vaskozl/prowlarr:3.2.0.5840-r0@sha256:a175875d01b6eb25d9ebfa17436f16b740c541eed845c1d935b040c027f792bd
     container_name: prowlarr
     network_mode: service:ts-prowlarr
     security_opt:
@@ -119,7 +119,7 @@ services:
       - arr-internal
 
   lidarr:
-    image: ghcr.io/vaskozl/lidarr:4.0.0.5292-r0@sha256:c6617cbdf643ca1a3afa13fb0a6c45eb16d91a704e73367b87847e098bfad42b
+    image: ghcr.io/vaskozl/lidarr:4.0.0.5292-r0@sha256:9ce1c27018c7bc820df607d7d72119975e48ccf36772172f60f35f3ef08db8af
     container_name: lidarr
     network_mode: service:ts-lidarr
     depends_on:
