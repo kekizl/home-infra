@@ -74,7 +74,7 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: ghcr.io/vaskozl/grafana:13.0.15@sha256:44c68ac16fca9f3e08c9b3facffabd18c366ba79ac8e0faa52bd9400ddb15f44
+    image: ghcr.io/vaskozl/grafana:13.0.15@sha256:8e9bb3967dd2afa49236fc48fed5c546087227c7d7e053f859faec8de14cf738
     container_name: grafana
     restart: unless-stopped
     network_mode: service:ts-grafana
@@ -164,7 +164,7 @@ services:
     restart: unless-stopped
 
   node-exporter:
-    image: ghcr.io/vaskozl/prometheus-node-exporter:1.13.1@sha256:c11a5d8c45897362e21142034276229a8d03987b827ffa88f2025a313a4edb9c
+    image: ghcr.io/vaskozl/prometheus-node-exporter:1.13.1@sha256:e238459da3b184a138131e48132efc033db3a8afe0b1dc884f1dbd603829500c
     container_name: node-exporter
     restart: unless-stopped
     network_mode: service:ts-node-exporter
@@ -269,7 +269,7 @@ services:
 
   # ---- uptime-kuma socket proxy ----
   socket-proxy-kuma:
-    image: tecnativa/docker-socket-proxy:3.4@sha256:ce56048233667f37a67c5b5696782b513b14d3af22843db82bec9b2eb810b3c1
+    image: tecnativa/docker-socket-proxy:3.4@sha256:c515059ceacd2c91caae8c89476d2bdd16d5380cd87fd408dabc11a1ba106c78
     container_name: socket-proxy-kuma
     restart: unless-stopped
     security_opt:
