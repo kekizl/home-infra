@@ -55,7 +55,7 @@ services:
       - ${MC_ROOT}/backups:/backups
 
   mc:
-    image: itzg/minecraft-server:2026.12.0-java25@sha256:a24eddcd8030a3d1debf24ab0a569203838481abf77bcf8225c9ee4254b066b1
+    image: itzg/minecraft-server:2026.12.1-java25@sha256:d71916ce6996a920963e385a9b48fb1888a96ca1c430e9a2290404f094d234c1
     container_name: mc
     network_mode: service:ts-mc
     depends_on:
@@ -111,7 +111,7 @@ services:
       - mc-net
 
   homestead-mc:
-    image: itzg/minecraft-server:2026.12.0-java17@sha256:149b8b187ebadb84fee4a53b973a6564bb1d87e678448a4adc547ad2de96d6b2   # pin a @sha256 digest after pulling
+    image: itzg/minecraft-server:2026.12.1-java17@sha256:62c1dec57d1f530ba0974ca60ee621e9e6a56137fe8aef02deee7399ccfd12e1   # pin a @sha256 digest after pulling
     container_name: homestead-mc
     network_mode: service:ts-homestead
     depends_on:

@@ -75,7 +75,7 @@ services:
       - arr-internal
 
   prowlarr:
-    image: ghcr.io/vaskozl/prowlarr:3.2.0.5840-r0@sha256:d0e686e6d8f63c0729cb945bdab51ac4fde207ffeb46136e089232836f09606c
+    image: ghcr.io/vaskozl/prowlarr:3.2.1.5871-r0@sha256:e08b7d87fbb7d0b31f1ff8e634422aeb3dc6df2a2f75a23d924de961c1578470
     container_name: prowlarr
     network_mode: service:ts-prowlarr
     security_opt:
