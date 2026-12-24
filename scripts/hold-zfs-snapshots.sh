@@ -5,10 +5,10 @@
 # This is scheduled with crontab to run shortly before the restic container at 1:59 every day.
 
 SNAPSHOT_DIRS=(
-  "/mnt/Pool/App_Storage/Audiobookshelf/config/.zfs/snapshot"
-  "/mnt/Pool/App_Storage/Audiobookshelf/metadata/.zfs/snapshot"
-  "/mnt/Pool/App_Storage/Navidrome/data/.zfs/snapshot"
-  "/mnt/Pool/App_Storage/Navidrome/music/.zfs/snapshot"
+#  "/mnt/Pool/App_Storage/Audiobookshelf/config/.zfs/snapshot"
+#  "/mnt/Pool/App_Storage/Audiobookshelf/metadata/.zfs/snapshot"
+#  "/mnt/Pool/App_Storage/Navidrome/data/.zfs/snapshot"
+#  "/mnt/Pool/App_Storage/Navidrome/music/.zfs/snapshot"
   "/mnt/Pool/App_Storage/immich/data/.zfs/snapshot"
   "/mnt/Pool/App_Storage/immich/immich_postgres16/.zfs/snapshot"
   "/mnt/Pool/App_Storage/syncthing/config/.zfs/snapshot"
