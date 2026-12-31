@@ -25,7 +25,7 @@ services:
     restart: unless-stopped
 
   syncthing:
-    image: ghcr.io/vaskozl/syncthing:2.1.7@sha256:cc1d9caeb326b53ae9deb3dad31113b6a4e9973c29e25c2583a1c15ef45d2194
+    image: ghcr.io/vaskozl/syncthing:2.1.7@sha256:a2e5d0d641697b35328a8af3236f25c8b83bfacf442201062511a0c935330fa6
     container_name: syncthing
     restart: unless-stopped
     network_mode: service:ts-syncthing
