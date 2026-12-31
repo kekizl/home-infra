@@ -2,7 +2,7 @@ version: "3.9"
 
 services:
   doco-cd:
-    image: ghcr.io/kimdre/doco-cd:0.144.0@sha256:29cb8691c16df8a65fb1248ae6dafe901dfeb4c68ff889a00321b298997e455e
+    image: ghcr.io/kimdre/doco-cd:0.146.0@sha256:f1e08e724653f290d4dc5fd08bcf9dd93bd538993eb1917d86e9331be4b73ad6
     container_name: doco-cd
     restart: unless-stopped
     env_file:

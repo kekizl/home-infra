@@ -111,7 +111,7 @@ services:
       - mc-net
 
   homestead-mc:
-    image: itzg/minecraft-server:2026.12.1-java17@sha256:62c1dec57d1f530ba0974ca60ee621e9e6a56137fe8aef02deee7399ccfd12e1   # pin a @sha256 digest after pulling
+    image: itzg/minecraft-server:2026.12.2-java17@sha256:b8515df3145c7dd3dc1528f25156c607a300410d0fd0618bda21b5408666971a   # pin a @sha256 digest after pulling
     container_name: homestead-mc
     network_mode: service:ts-homestead
     depends_on:
@@ -148,7 +148,7 @@ services:
     restart: unless-stopped
 
   homestead-backup:
-    image: itzg/mc-backup:2026.12.3@sha256:2ab7e6fc9565ad99df4ab6fac512211188ac055c3d136c781ed30567b1e41ae6
+    image: itzg/mc-backup:2026.12.4@sha256:afd3af84dc7a9b7095687d2403898837088601f737323bbf10e0864ea3aa12b3
     container_name: homestead-backup
     network_mode: service:ts-homestead
     restart: unless-stopped
