@@ -26,7 +26,7 @@ services:
     restart: unless-stopped
 
   node-exporter:
-    image: ghcr.io/vaskozl/prometheus-node-exporter:1.13.1@sha256:c6b9f6d8bffbdaa5644dfec67acd5044d04e84992c0fe09dafd4f9712a24333b
+    image: ghcr.io/vaskozl/prometheus-node-exporter:1.13.1@sha256:2fbb3ea012afe33128f48c68d6d6f169c071ced5500dc1171cd6c30675ec8bd1
     container_name: node-exporter
     restart: unless-stopped
     network_mode: service:ts-nas-node-exporter
